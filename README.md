@@ -1,164 +1,50 @@
-<div align="center">
+<!--
+  Tout le visuel est généré par scripts/build_profile.py (GitHub Action quotidienne).
+  Pour changer le pense-bête « En ce moment » : modifier data/now.json.
+-->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&height=60&lines=Salut%2C+je+suis+Maxime+%F0%9F%91%8B;D%C3%A9veloppeur+Full+Stack+%E2%9C%A8;Augment%C3%A9+par+l%27IA+%F0%9F%A4%96;Dispo+imm%C3%A9diatement+pour+un+CDI+%F0%9F%9A%80" alt="Typing SVG" />
+<a href="https://maximeguillemin.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" width="100%" alt="Maxime Guillemin, développeur full stack augmenté par l'IA. TypeScript, React, Next.js, NestJS, PostgreSQL. Disponible immédiatement pour un CDI, Clermont-Ferrand.">
+  </picture>
+</a>
 
-**Développeur full stack augmenté par l'IA** · TypeScript · React · Next.js · NestJS
+<p align="center">
+  Je conçois et livre des applications web de bout en bout. Je m'appuie sur <b>Claude Code</b> pour cadrer, concevoir et coder plus vite, en <b>relisant et validant</b> chaque changement avant de le fusionner. De l'IA comme levier, pas comme pilote automatique.
+</p>
 
-📍 Clermont-Ferrand, France &nbsp;•&nbsp; 🟢 Disponible immédiatement pour un CDI
+<p align="center">
+  <a href="https://maximeguillemin.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><img src="./assets/btn-portfolio-light.svg" width="190" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/maxime-guillemin-5754a4262"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><img src="./assets/btn-linkedin-light.svg" width="190" alt="LinkedIn"></picture></a>
+  <a href="mailto:maximeguillemin77@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><img src="./assets/btn-email-light.svg" width="190" alt="Me contacter par email"></picture></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-maximeguillemin.dev-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1b27)](https://maximeguillemin.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maxime_Guillemin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27)](https://linkedin.com/in/maxime-guillemin-5754a4262)
-[![Email](https://img.shields.io/badge/Email-Me_écrire-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b27)](mailto:maximeguillemin77@gmail.com)
+<br>
 
-<img src="https://komarev.com/ghpvc/?username=maxguillemin-dev&label=Profile+views&color=7AA2F7&style=flat-square" alt="Profile views" />
-
-</div>
-
----
-
-<div align="center">
-
-<h3><code>max@github ~ $ ./contributions.sh</code></h3>
-<img src="./contrib-heatmap.svg?v=1796755310" width="860" alt="Contribution heatmap" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+  <img src="./assets/about-light.svg" width="100%" alt="À propos : 2 ans d'alternance chez Les Biens en Commun (casiers connectés), Master Epitech (2025) et titre RNCP niveau 6, français natif et anglais B1 vers B2. Frontend : TypeScript, React, Next.js, Tailwind CSS, Zustand. Backend : NestJS, Node.js, PostgreSQL, pgvector. DevOps : Docker, AWS, Vercel, Git. IA : Claude Code, Claude API, OpenAI API.">
+</picture>
 
 <br><br>
 
-<h3><code>max@github ~ $ whoami</code></h3>
-<table>
-  <tr>
-    <td valign="top"><img src="./ascii-banner.svg" width="370" alt="Maxime Guillemin" /></td>
-    <td valign="top"><img src="./info-card.svg" width="490" alt="Info card" /></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://maximeguillemin.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-portfolio-dark.svg"><img src="./assets/project-portfolio-light.svg" width="49%" alt="Portfolio Mac OS 9, en ligne sur maximeguillemin.dev : un bureau Mac OS 9 qui fonctionne vraiment, avec intro 3D du moniteur, fenêtres déplaçables et sons d'époque. Next.js, React, TypeScript, Three.js, Tailwind."></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-milo-dark.svg"><img src="./assets/project-milo-light.svg" width="49%" alt="Milo, en développement : cockpit Linux pour piloter ses agents IA (Claude Code), avec approbations lisibles, règles par projet et journal d'audit. Rust, Tauri, TypeScript."></picture>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://maximeguillemin.dev/">Voir le portfolio</a> · <a href="https://github.com/maxguillemin-dev/retro-desktop-portfolio">Code source</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  Milo : dépôt privé, ouverture en open source prévue
+</p>
 
-Je conçois et livre des applications web de bout en bout, et je m'appuie sur **Claude Code** pour cadrer, concevoir et coder plus vite, en **relisant et validant** chaque changement avant de le fusionner. De l'IA comme levier, pas comme pilote automatique.
+<br>
 
----
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/note-now-dark.svg"><img src="./assets/note-now-light.svg" width="49%" alt="Pense-bête : ce sur quoi je travaille en ce moment"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/note-activity-dark.svg?v=1"><img src="./assets/note-activity-light.svg?v=1" width="49%" alt="Activité GitHub des 12 derniers mois, mise à jour chaque jour"></picture>
+</p>
 
-## 🛠️ Stack
-
-<div align="center">
-
-**🎨 Frontend**<br/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Zustand-433E38?style=for-the-badge&logoColor=white" alt="Zustand" />
-
-**⚙️ Backend & Data**<br/>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
-
-**☁️ DevOps**<br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-
-**🤖 AI**<br/>
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
-
-</div>
-
----
-
-## 🚀 Projets phares
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖥️ Portfolio Web</h3>
-      <img src="https://img.shields.io/badge/●_En_ligne-2ea043?style=flat-square" alt="En ligne" /><br/><br/>
-      Bureau interactif façon <i>retro computer</i> : fenêtres déplaçables, responsive mobile, multilingue (FR/EN).<br/><br/>
-      <sub><code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Zustand</code></sub><br/><br/>
-      <a href="https://maximeguillemin.dev/">🔗 maximeguillemin.dev</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔌 Serveur MCP TypeScript</h3>
-      <img src="https://img.shields.io/badge/●_En_conception-d29922?style=flat-square" alt="En conception" /><br/><br/>
-      Serveur Model Context Protocol qui relie l'API GitHub et l'API Claude, pour une meilleure collaboration entre développeurs et IA.<br/><br/>
-      <sub><code>TypeScript</code> · <code>MCP</code> · <code>GitHub API</code> · <code>Claude API</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📈 Bot de Paper Trading Multi-Agents</h3>
-      <img src="https://img.shields.io/badge/●_En_conception-d29922?style=flat-square" alt="En conception" /><br/><br/>
-      Des agents IA analysent le marché et simulent des ordres. Aucun argent réel : idéal pour tester des stratégies.<br/><br/>
-      <sub><code>NestJS</code> · <code>Next.js</code> · <code>PostgreSQL</code> · <code>Claude API</code> · <code>Alpaca API</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🐧 Linux Companion App</h3>
-      <img src="https://img.shields.io/badge/●_En_planification-1f6feb?style=flat-square" alt="En planification" /><br/><br/>
-      Application compagnon pour développeurs Linux, inspirée par Coucou : interface intuitive, monitoring système, intégration développeur.<br/><br/>
-      <sub><code>TypeScript</code> · <code>Desktop App</code> · <code>System Monitoring</code></sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-## 🌱 En ce moment
-
-```diff
-+ Conception d'un serveur MCP en TypeScript
-+ Apprentissage de Claude Code et de l'API Claude
-+ Amélioration de l'anglais oral (B1 → B2)
-! Recherche de mon premier CDI full stack en France
-```
-
----
-
-## 📊 Stats GitHub
-
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=maxguillemin-dev&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxguillemin-dev&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" alt="Top Languages" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=maxguillemin-dev&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies" />
-
-</div>
-
----
-
-## 💬 Citation
-
-<div align="center">
-
-> *« Any fool can write code that a computer can understand. Good programmers write code that humans can understand. »*
-> — **Martin Fowler**
-
-</div>
-
----
-
-## 🎮 Hors du code
-
-🇯🇵 Culture japonaise &nbsp;•&nbsp; 🎮 Jeux vidéo &nbsp;•&nbsp; 🃏 Cartes à collectionner &nbsp;•&nbsp; 🧠 Développement personnel
-
----
-
-## 📬 Me contacter
-
-<div align="center">
-
-Le plus simple : le formulaire de mon [portfolio](https://maximeguillemin.dev/), ou directement par [email](mailto:maximeguillemin77@gmail.com) / [LinkedIn](https://linkedin.com/in/maxime-guillemin-5754a4262).
-
-*Construisons quelque chose ensemble. Avec l'IA quand c'est pertinent, avec rigueur toujours.* 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7AA2F7&height=100&section=footer" alt="" width="100%" />
-
-</div>
+<p align="center"><sub><i>Il est maintenant possible d'éteindre votre ordinateur en toute sécurité.</i></sub></p>

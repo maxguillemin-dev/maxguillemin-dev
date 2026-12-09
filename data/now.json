@@ -1,0 +1,9 @@
+{
+  "_comment": "Edit this list to update the yellow 'En ce moment' sticky note. The last item with \"highlight\": true is drawn in bold.",
+  "items": [
+    {"text": "Milo : suivi des tokens par session"},
+    {"text": "Serveur MCP « GitHub augmenté » en TypeScript"},
+    {"text": "Anglais oral : B1 → B2"},
+    {"text": "Décrocher mon premier CDI full stack", "highlight": true}
+  ]
+}

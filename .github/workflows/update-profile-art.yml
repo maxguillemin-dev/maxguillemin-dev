@@ -6,25 +6,25 @@ name: Update profile art
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/update-profile-art.yml"]
+    paths: ["scripts/**", "data/now.json", ".github/workflows/update-profile-art.yml"]
 
 permissions:
   contents: write
 
 jobs:
-  heatmap:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install requests==2.32.3 beautifulsoup4==4.12.3
+      - run: pip install -r scripts/requirements.txt
       - run: python scripts/fetch_contributions.py
-      - run: python scripts/render_heatmap_svg.py
-      - name: Bust image cache
-        run: sed -i -E "s#contrib-heatmap.svg(\?v=[0-9]+)?#contrib-heatmap.svg?v=$(date +%s)#" README.md
+      - run: python scripts/build_profile.py
+      - name: Bust image cache of the activity note
+        run: sed -i -E "s#(note-activity-(light|dark)\.svg)(\?v=[0-9]+)?#\1?v=$(date +%s)#g" README.md
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: refresh contribution graph [skip ci]"
-          file_pattern: "data/contributions.json contrib-heatmap.svg README.md"
+          commit_message: "chore: refresh profile art [skip ci]"
+          file_pattern: "data/contributions.json assets/*.svg README.md"
