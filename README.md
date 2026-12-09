@@ -44,7 +44,7 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/note-now-dark.svg"><img src="./assets/note-now-light.svg" width="49%" alt="Pense-bête : ce sur quoi je travaille en ce moment"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/note-activity-dark.svg?v=1"><img src="./assets/note-activity-light.svg?v=1" width="49%" alt="Activité GitHub des 12 derniers mois, mise à jour chaque jour"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/note-activity-dark.svg?v=1796838995"><img src="./assets/note-activity-light.svg?v=1796838995" width="49%" alt="Activité GitHub des 12 derniers mois, mise à jour chaque jour"></picture>
 </p>
 
 <p align="center"><sub><i>Il est maintenant possible d'éteindre votre ordinateur en toute sécurité.</i></sub></p>
